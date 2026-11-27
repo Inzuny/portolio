@@ -1,0 +1,371 @@
+@charset "utf-8";
+
+/* CSS Document */
+
+/*////////////////////////// 
+/////   Seteos Generales
+//////////////////////////*/
+
+:root {
+    --color-negro: #282828;
+    --color-rosa: #F4A9ED;
+    --color-verde: #5ADDB8;
+    --color-azul: #A9BEF4;
+    --color-blanco: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+    font-family: "IBM Plex Mono", monospace;
+    color: var(--color-negro);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul,
+ol {
+    list-style-type: none;
+    margin-block: 0;
+    padding: 0;
+}
+
+main h1 {
+    font-weight: 700;
+    font-style: normal;
+    font-size: 2em;
+    padding: 10px 0;
+    text-transform: uppercase;
+    border: 2px solid var(--color-negro);
+    border-width: 2px 0;
+
+}
+
+main h2 {
+    font-size: 1.5em;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+main p {
+    font-size: 1.4em;
+    font-weight: 400;
+    line-height: 1.5em;
+}
+
+main input,
+main label,
+main textarea {
+    font-size: 1.5em;
+    font-weight: 400;
+}
+
+main a {
+    font-size: 1.4em;
+    font-weight: 700;
+}
+
+/*////////////////////////// 
+/////   NAV 
+//////////////////////////*/
+
+nav {
+    display: flex;
+    background-color: var(--color-negro);
+    flex-flow: row wrap;
+    height: 48px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    box-sizing: content-box;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    width: 75vw;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+
+nav a {
+    color: var(--color-blanco);
+    font-size: 2em;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    transition: all 0.2s cubic-bezier(0.18, 0.89, 0.32, 1.28);
+    padding: 12px 26px;
+    text-transform: uppercase;
+
+}
+
+.logo-navbar {
+    background-color: var(--color-blanco);
+    font-size: 26px;
+    font-weight: 400;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 36px 12px 24px;
+}
+
+.change-language {
+    color: var(--color-blanco);
+    font-size: 26px;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    transition: all 0.2s cubic-bezier(0.18, 0.89, 0.32, 1.28);
+    padding: 12px 26px;
+}
+
+.displayup a:hover {
+    transform-origin: 24px 24px;
+    transform: translate(12px, 12px);
+
+}
+
+.trabajos-display:hover {
+    color: var(--color-verde);
+    background-color: var(--color-negro);
+    box-shadow: -10px -10px var(--color-verde), -24px -24px var(--color-negro);
+
+}
+
+.contacto-display:hover {
+    color: var(--color-azul);
+    background-color: var(--color-negro);
+    box-shadow: -10px -10px var(--color-azul), -24px -24px var(--color-negro);
+}
+
+/*////////////////////////// 
+/////   Mains
+//////////////////////////*/
+
+main {
+    display: flex;
+    flex-flow: column wrap;
+    width: 75vw;
+    gap: 2em;
+    margin: 4em 0 8em 0;
+}
+
+/*////////////////////////// 
+/////   Footer
+//////////////////////////*/
+
+footer {
+    display: flex;
+    flex-flow: row;
+    width: 75vw;
+    justify-content: space-between;
+    align-items: start;
+
+}
+
+footer section {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-evenly;
+    gap: 2em;
+    align-content: center;
+}
+
+footer ul {
+    display: flex;
+    flex-flow: column wrap;
+    align-items: start;
+    gap: 1em;
+    margin-block: 0;
+    padding: 0;
+}
+
+footer li {
+    display: flex;
+    width: 100%;
+    flex-flow: row wrap;
+    align-items: start;
+    justify-content: space-between;
+    gap: 4em;
+    margin-block: 0;
+    padding: .1em;
+    stroke: 2px solid var(--color-negro);
+    border-bottom: var(--color-negro) solid 2px;
+    border-top: var(--color-negro) solid 2px;
+}
+
+footer div {
+    display: flex;
+    stroke: 2px solid var(--color-negro);
+    border-bottom: var(--color-negro) solid 2px;
+    justify-content: end;
+    width: 36px;
+}
+
+footer a,
+footer p {
+    font-size: 1.2em;
+    font-weight: 600;
+    opacity: 0.7;
+}
+
+/*////////////////////////// 
+/////   Formularios Contacto
+//////////////////////////*/
+
+form {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-flow: column wrap;
+    gap: 1em;
+    color: var(--color-blanco);
+}
+
+form p {
+    padding: 20px 0 30px 0;
+        font-size: 1.6em;
+        font-weight: 800;
+
+}
+
+form section {
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-flow: column;
+    flex: 1;
+}
+
+form div {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    gap: 2em;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: .5em 0;
+    border-width: 0px;
+    border-top: 2px solid var(--color-negro);
+    border-bottom: 2px solid var(--color-negro);
+    margin-bottom: 1em;
+}
+
+label {
+    width: 100%;
+    height: auto;
+    border-width: 0px;
+    border-top: 2px solid var(--color-negro);
+    border-bottom: 2px solid var(--color-negro);
+    margin-bottom: 1em;
+    justify-content: space-between;
+}
+
+input:hover,
+textarea:hover {
+    color: var(--color-blanco);
+    background-color: var(--color-negro);
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid var(--color-azul);
+    color: var(--color-blanco);
+}
+
+input[type="submit"] {
+    width: fit-content;
+    margin-left: auto;
+    height: auto;
+    text-transform: uppercase;
+    padding: .5em 2em;
+    font-size: 1.5em;
+    font-weight: 400;
+    color: var(--color-azul);
+    cursor: pointer;
+    background-color: var(--color-negro);
+}
+
+input[type="submit"]:hover {
+    font-weight: 700;
+    color: var(--color-negro);
+    background-color: var(--color-azul);
+}
+
+textarea {
+    height: 100%;
+}
+
+.label-mensaje {
+    margin-top: 20px;
+}
+
+.switch {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.switch input {
+    display: none;
+}
+
+.rail {
+    position: relative;
+    width: 8em;
+    height: 4em;
+    border-right: 2px solid var(--color-negro);
+    border-left: 2px solid var(--color-negro);
+}
+
+.square {
+    display: block;
+    width: 4em;
+    height: 4em;
+    background-color: var(--color-negro);
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    transition: transform .3s cubic-bezier(0.18, 0.89, 0.32, 1);
+    ;
+}
+
+.indicator {
+    width: 2em;
+    height: 2em;
+    background-color: var(--color-negro);
+    transition: all .3s ease-in-out;
+}
+
+.switch input:checked~.rail .square {
+    transform: translate(4em, -50%);
+}
+
+.switch input:checked~.indicator {
+    background-color: var(--color-azul);
+}
